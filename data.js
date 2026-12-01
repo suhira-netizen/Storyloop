@@ -9,24 +9,24 @@ window.STORYLOOP_DATA = {
       id: "second-heir",
       title: "The Second Heir",
       genre: "Drama",
-      style: "Painted",
+      style: "Cinematic Expressive Realism",
       logline: "A housemaid finds a birth certificate that could split a billionaire family in two.",
       cast: [
-        { id: "amara", name: "Amara", role: "Housemaid", color: "#ff7a6b", look: "Early 20s, dark braid, grey uniform, quick eyes" },
-        { id: "zayan", name: "Zayan Malik", role: "The heir", color: "#8fb4ff", look: "Late 20s, sharp suit, never smiles" },
-        { id: "kabir", name: "Kabir", role: "Repair-shop owner", color: "#ffc24b", look: "Mid 20s, oil-stained jacket, warm grin" }
+        { id: "amara", name: "Amara", role: "Housemaid", color: "#ff7a6b", look: "woman, early 20s, oval face, long dark braid over left shoulder, warm brown eyes, grey housemaid uniform with white collar, small silver earrings" },
+        { id: "zayan", name: "Zayan Malik", role: "The heir", color: "#8fb4ff", look: "man, late 20s, sharp jaw, swept-back black hair, cold grey eyes, tailored charcoal suit, never smiles" },
+        { id: "kabir", name: "Kabir", role: "Repair-shop owner", color: "#ffc24b", look: "man, mid 20s, curly dark hair, warm brown skin, easy grin, oil-stained canvas jacket over a white tee" }
       ],
       episodes: [
         {
           title: "The locked drawer",
           vote: { q: "Should Amara hand the paper over?", a: ["She hands it over", "She runs"], base: [41, 59] },
           panels: [
-            { scene: "mansion", living: true, fx: ["drift", "flicker"], chars: [], lines: [{ kind: "cap", text: "The Malik mansion. Forty rooms, and every one of them keeps a secret." }] },
-            { scene: "mansion", chars: [{ id: "amara", at: "c" }], lines: [{ kind: "say", who: "amara", text: "One more room, then I’m done for the night." }] },
-            { scene: "office", living: true, fx: ["flicker"], chars: [{ id: "amara", at: "l" }], lines: [{ kind: "think", who: "amara", text: "A locked drawer… and the key is still in it?" }] },
-            { scene: "office", chars: [{ id: "amara", at: "l" }], lines: [{ kind: "cap", text: "A birth certificate. Father: Haroon Malik. Son: Kabir." }, { kind: "think", who: "amara", text: "Kabir? There’s no Kabir in this family." }] },
-            { scene: "mansion", chars: [{ id: "amara", at: "l" }, { id: "zayan", at: "r" }], lines: [{ kind: "say", who: "zayan", text: "What are you doing in my father’s study?" }] },
-            { scene: "mansion", living: true, fx: ["drift", "glow"], chars: [{ id: "zayan", at: "c" }], lines: [{ kind: "say", who: "zayan", text: "Give me that paper. Now." }, { kind: "end", text: "To be continued…" }] }
+            { scene: "mansion", living: true, fx: ["drift", "flicker"], shot: "wide establishing shot from the gates, no people", action: "a quiet, watchful stillness, with one study window glowing", set: "a grand white mansion at night, forty lit windows, light rain, wet marble steps", motion: "rain falling, window lights flickering, slow camera push-in", chars: [], lines: [{ kind: "cap", text: "The Malik mansion. Forty rooms, and every one of them keeps a secret." }] },
+            { scene: "mansion", shot: "medium shot, waist up, eye level", action: "pauses in a dark corridor holding a cleaning cloth, tired but alert", set: "a mansion corridor at night, gilded portraits, a chandelier as the only light", chars: [{ id: "amara", at: "c" }], lines: [{ kind: "say", who: "amara", text: "One more room, then I’m done for the night." }] },
+            { scene: "office", living: true, fx: ["flicker"], shot: "medium close-up from slightly above", action: "slowly pulls open a locked desk drawer, eyes wide with suspicion", set: "a wood-panelled study at night, a brass desk lamp as the only light, dust floating in the beam", motion: "dust drifting in the lamp beam, lamp flickering once every 3 seconds", chars: [{ id: "amara", at: "l" }], lines: [{ kind: "think", who: "amara", text: "A locked drawer… and the key is still in it?" }] },
+            { scene: "office", shot: "tight close-up on her face", action: "reads an old birth certificate in shock, lips parted, breath held", set: "the same study, lamp light falling across the paper", chars: [{ id: "amara", at: "l" }], lines: [{ kind: "cap", text: "A birth certificate. Father: Haroon Malik. Son: Kabir." }, { kind: "think", who: "amara", text: "Kabir? There’s no Kabir in this family." }] },
+            { scene: "mansion", shot: "over-the-shoulder from behind Amara", action: "Zayan stands in the doorway, cold and furious; Amara freezes", set: "the study doorway, corridor chandelier glowing behind him", chars: [{ id: "amara", at: "l" }, { id: "zayan", at: "r" }], lines: [{ kind: "say", who: "zayan", text: "What are you doing in my father’s study?" }] },
+            { scene: "mansion", living: true, fx: ["drift", "glow"], shot: "dramatic low-angle close-up", action: "holds out his hand, demanding the paper, jaw tight", set: "the study doorway, backlit by the chandelier", motion: "slow push-in, chandelier light pulsing, his breath visible", chars: [{ id: "zayan", at: "c" }], lines: [{ kind: "say", who: "zayan", text: "Give me that paper. Now." }, { kind: "end", text: "To be continued…" }] }
           ]
         },
         {
@@ -47,7 +47,7 @@ window.STORYLOOP_DATA = {
       id: "signal-after-midnight",
       title: "Signal After Midnight",
       genre: "Mystery",
-      style: "Noir",
+      style: "Cinematic Expressive Realism",
       logline: "A late-night radio host gets a caller who knows tomorrow’s headlines.",
       cast: [
         { id: "noor", name: "Noor", role: "Radio host", color: "#4fd1c5", look: "30s, headphones round her neck, tired eyes" },
@@ -72,7 +72,7 @@ window.STORYLOOP_DATA = {
       id: "monsoon-hearts",
       title: "Monsoon Hearts",
       genre: "Romance",
-      style: "Webtoon",
+      style: "Cinematic Expressive Realism",
       logline: "Two strangers share a bus stop, an umbrella, and the worst storm of the year.",
       cast: [
         { id: "hira", name: "Hira", role: "Bookworm", color: "#ffb86b", look: "Mid 20s, yellow raincoat, same book every day" },

@@ -1,0 +1,66 @@
+{
+  "name": "Storyloop",
+  "colors": {
+    "background": "#100F18",
+    "player": "#08070D",
+    "card": "#1B1926",
+    "raised": "#302C40",
+    "border": "#81788F",
+    "text": "#F8F4FF",
+    "textMuted": "#C4BBD2",
+    "brand": "#E9A9FF",
+    "onBrand": "#20102D",
+    "accentLive": "#79E5D4",
+    "accentVote": "#FFD18A",
+    "danger": "#FF9BAA",
+    "bubble": "#FFF8EE",
+    "thought": "#E9E4F5",
+    "bubbleText": "#20182A",
+    "captionBackground": "rgba(8,7,13,0.92)"
+  },
+  "fonts": {
+    "display": "Playfair Display",
+    "interface": "Inter",
+    "lettering": "Nunito"
+  },
+  "radius": {
+    "small": "8px",
+    "medium": "14px",
+    "large": "22px"
+  },
+  "bubbles": {
+    "textSize": "17px",
+    "textWeight": 800,
+    "nameSize": "12px",
+    "shadow": "0 4px 14px rgba(0,0,0,.35)"
+  },
+  "genres": {
+    "Drama": {
+      "keyLight": "#FFC184",
+      "shadow": "#173B48",
+      "mood": "Glamorous emotional tension; golden facial light, teal shadows, luxurious textures and intimate expressive acting."
+    },
+    "Mystery": {
+      "keyLight": "#D9E6FF",
+      "shadow": "#17283D",
+      "mood": "Atmospheric suspense; cool window light, deep blue shadows, selective warm practicals and guarded expressions."
+    },
+    "Romance": {
+      "keyLight": "#FFD0B0",
+      "shadow": "#49304C",
+      "mood": "Intimate dreamy warmth; peach-gold skin highlights, plum shadows, soft bokeh and nuanced chemistry."
+    },
+    "Thriller": {
+      "keyLight": "#FFD09A",
+      "shadow": "#102E36",
+      "mood": "Unsettling urgency; hard amber practicals, petrol shadows, controlled contrast and sharply readable fear or resolve."
+    },
+    "Fantasy": {
+      "keyLight": "#FFE0A0",
+      "shadow": "#302354",
+      "mood": "Ethereal wonder; luminous gold, violet shadows, magical practical sources and richly textured worlds."
+    }
+  },
+  "promptTemplate": "Storyloop signature art direction: Cinematic Expressive Realism. Create a premium vertical 9:16 (1080 x 1920) cinematic illustrated drama frame: [CHARACTER] performs [ACTION] in [SET], framed as [SHOT]. Use the approved Storyloop visual reference as a STYLE reference, never as a mandatory cast or facial identity. Blend sophisticated human beauty and believable adult proportions with expressive stylized facial acting, sculptural 3D volume, painterly surface textures, deliberate graphic contours, rich color grading and finely rendered hair and fabric. Faces are distinctive, beautiful and emotionally compelling: individualized facial silhouettes, noses, lips, brows, eye shapes, complexions and hairstyles; expressive slightly enlarged eyes, clear iris detail and catchlights, soft skin with subtle natural texture. Exaggerate emotion through brows, eyelids, gaze, mouth shapes, asymmetry and posture rather than extreme anatomy. Avoid generic animation-house aesthetics; aim for a recognizable mature illustrated micro-drama look. Support diverse ages, cultures, body types, genres and fictional worlds; respect the story's character descriptions. For each new story, automatically establish stable character identity descriptions and visual references behind the scenes, reuse them across shots, episodes and animation, and preserve wardrobe continuity unless the narrative changes it. Do not reuse the same cast across unrelated stories. Use warm golden facial key light, cool teal rim or genre-appropriate shadow colors, deep rich shadows, soft haze or bokeh and a motivated visible practical light source. Keep the face the brightest focal region when present. Reserve top 40% as visually quiet overlay space, place faces in middle third, keep bottom 14% clear of important details; for establishing and insert shots prioritize the narrative subject without adding people. No baked-in text, letters, captions or speech bubbles. Compose each shot for both tap-through illustrated playback and future autoplay animated micro-drama playback. For living panels use subtle coherent blinking, breathing, hair or fabric drift, rain, flickering light or slow camera movement; for seamless loops return to the starting state without jumps. For narrative video shots allow motivated character acting and camera movement while preserving identity, spatial continuity and stable anatomy; do not force a loop on a narrative action. Keep dialogue, voices, music, sound effects and captions as separate production layers. Use genre lighting guidance without losing the signature art style. For UI overlays use text or textMuted on dark surfaces, onBrand on brand buttons, bubbleText on bubble or thought fills, and dark captionBackground behind caption text; use dark onBrand text for filled bright accent badges or use accent-colored text on dark surfaces.",
+  "negativePrompt": "Generic interchangeable AI faces, identical romantic leads across unrelated stories, identity drift, face swapping, inconsistent facial structure, eye color or hairline, unintended wardrobe changes, photorealistic live-action look, flat vector cartoon, anime line art, plastic toy skin, waxy surfaces, infantile adult proportions, oversized spherical eyes, caricature that destroys attractiveness, beauty-filter homogenization, lifeless expressions, stiff poses, distorted anatomy, extra fingers, broken hands, harsh blown highlights, muddy faces, cluttered overlay zones, embedded text, letters, logos, watermarks, speech bubbles, flicker, temporal face morphing, unstable eyes, texture crawling, warped backgrounds, abrupt loop seams, jitter, unintended camera jumps, inconsistent lighting or spatial continuity."
+}
